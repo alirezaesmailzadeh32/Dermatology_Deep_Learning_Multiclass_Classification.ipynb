@@ -114,6 +114,35 @@ Evaluate the trained model using:
 
 ---
 
+## Model Performance
+
+### Classification Report
+
+```text
+              precision    recall  f1-score   support
+
+         0.0       0.96      1.00      0.98        23
+         1.0       1.00      0.83      0.91        12
+         2.0       1.00      0.93      0.97        15
+         3.0       0.77      1.00      0.87        10
+         4.0       1.00      1.00      1.00        10
+         5.0       1.00      0.75      0.86         4
+
+    accuracy                           0.95        74
+   macro avg       0.95      0.92      0.93        74
+weighted avg       0.96      0.95      0.95        74
+```
+
+### Performance Summary
+
+- Overall Accuracy: **95%**
+- Strong classification performance across all disease categories
+- High precision and recall for most classes
+- Minor misclassification observed in classes with smaller sample sizes
+- The neural network demonstrates strong generalization capability for medical multi-class classification tasks
+
+---
+
 ## 7. Visualization
 
 Plot:
